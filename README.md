@@ -6,5 +6,6 @@ capstone project
 ##DATA CLEANING
 I haven't done so much yet regarding data cleaning since for the moment it is only one dataset, 
 
-##AI disclosure
-I asked help because I kept
+## AI disclosure
+A little help from chatgpt for the very last part
+
